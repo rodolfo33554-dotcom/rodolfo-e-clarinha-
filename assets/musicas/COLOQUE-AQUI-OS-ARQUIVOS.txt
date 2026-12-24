@@ -1,0 +1,10 @@
+COLOQUE OS CINCO ARQUIVOS MP3 NESTA PASTA.
+
+Use estes nomes exatos:
+palpite.mp3
+ultimo-romance.mp3
+quem-de-nos-dois.mp3
+se-voce-quiser.mp3
+vambora.mp3
+
+Os nomes precisam ser iguais aos indicados para os players do site encontrarem os áudios.
